@@ -2,5 +2,11 @@
 Members- Apsara, Chathuni, Joannah, Sanuli, Yehansa, Zahara
 
 
-Data Source & Acknowledgments: https://www.kaggle.com/datasets/yogeshm01/spotify-artist-streaming-analytics-20152025/data
-                              (Kaggle: Yogesh Mishra)
+Data Source & Acknowledgments: (Kaggle: Yogesh Mishra)
+
+https://www.kaggle.com/datasets/yogeshm01/spotify-artist-streaming-analytics-20152025/data
+(This dataset is synthetic rather than from a real-world Spotify dataset. This dataset designed which is closely precise to replicate of Spotify's underlying patterns. )
+
+
+                              
+                              
